@@ -13,22 +13,22 @@ sns.lineplot(data=df, x="months", y="sales", label="o")
 plt.title("months sales")
 plt.show()
 
-sns.barplot(data=df, x="months", y="sales")
+sns.barplot(data=df, x="months", y="sales",label="o")
 plt.title("months sales")
 plt.show()
 
-sns.scatterplot(data=df, x="months", y="sales")
+sns.scatterplot(data=df, x="months", y="sales" , label="o")
 plt.title("months sales")
 plt.show()
 
-sns.histplot(data=df, x="months", y="sales")
+sns.histplot(data=df, x="months", y="sales", label="o")
 plt.title("months sales")
 plt.show()
 
-sns.boxplot(data=df, x="months", y="sales")
+sns.boxplot(data=df, x="months", y="sales", label="o")
 plt.title("months sales")
 plt.show()
 
-sns.countplot(data=df, x="months", y="sales")
+sns.countplot(data=df, x="months", y="sales", label="o")
 plt.title("months sales")
 plt.show()
